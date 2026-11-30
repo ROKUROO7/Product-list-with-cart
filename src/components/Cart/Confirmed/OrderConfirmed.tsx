@@ -7,7 +7,6 @@ export function OrderConfirmed({isOpen}: Record<string, boolean>) {
     const { itemsinCart, setItemsinCart, setConfirmed } = useMainContext()
     const orderTotal = checkoutTotal(itemsinCart)
 
-    
     return(
         <ModalOverlay 
             isOpen={isOpen}
@@ -51,7 +50,7 @@ export function OrderConfirmed({isOpen}: Record<string, boolean>) {
                             Start New Order
                         </Button>
                     </>
-                    )}
+                    )} 
                 </Dialog>
             </Modal>
         </ModalOverlay>
