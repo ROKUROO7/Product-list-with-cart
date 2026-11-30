@@ -8,9 +8,6 @@ export interface IteminCart {
     thumbnail: string;
 }
 
-// export type IteminCart = Record<string, number>;
-
-
 interface TypeContext {
     data: Data[];
     itemsinCart: IteminCart[];

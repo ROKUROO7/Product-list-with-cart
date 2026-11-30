@@ -1,7 +1,6 @@
 import { MainContext, type IteminCart } from "./MainContext"
 import { useFetchData, type Data } from "../hooks/fetchData";
 import { useState } from "react";
-// import { CartItem } from "../components/Cart/CartItem";
 
 interface Child {
     children: React.ReactNode;
