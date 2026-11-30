@@ -19,7 +19,7 @@ export function Cart() {
             {cartEmpty ? <CartEmpty /> : <CartCheckout />}
         </section>
         {
-            confirmed ? <OrderConfirmed /> : null
+            confirmed ? <OrderConfirmed isOpen={confirmed}/> : null
         }
         </>
     )

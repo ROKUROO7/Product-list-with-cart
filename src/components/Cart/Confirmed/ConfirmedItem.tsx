@@ -3,7 +3,7 @@ import { itemTotal } from "../../../functions/checkout";
 
 export function ConfirmedItem({name, quantity, price, thumbnail}: IteminCart) {
     const total = itemTotal(price, quantity)
-
+    
     return(
         <article className="py-6 flex flex-row justify-between items-center">
             <header className="flex flex-row gap-4">
