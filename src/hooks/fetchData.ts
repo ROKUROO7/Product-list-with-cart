@@ -33,14 +33,13 @@ function validDataArray(data: unknown[]): data is Data[] {
 }
 
 export function useFetchData() {
-    const path = "./data.json"
     const [data, setData] = useState<Data[]>([])
 
     useEffect(
         () => {
             (async () => {
                 try{
-                    const response = await fetch(path)
+                    const response = await fetch(`${import.meta.env.BASE_URL}/data.json`)
                     if(!response.ok) throw new Error(`Error ${response.status}`)
 
                     const recivedData = await response.json()
