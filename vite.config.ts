@@ -10,5 +10,5 @@ export default defineConfig({
     babel({ presets: [reactCompilerPreset()] }),
     tailwindcss()
   ],
-  base: '/product-list-with-cart/',
+  base: '/Product-list-with-cart/',
 })
